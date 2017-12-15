@@ -12,7 +12,7 @@
 * RNF[002] O sistema emitirá relatórios de produtos cadastrados;
 * RNF[003] O cadastro de produtos deverá conter nomenclaturas fiscais;
 
-
+# Diagrama ER:
  
 ![25393990_1492193750898178_990241695_n](https://user-images.githubusercontent.com/26372223/34025045-d1b3c006-e134-11e7-9d06-baab0e85d3e6.png)
 

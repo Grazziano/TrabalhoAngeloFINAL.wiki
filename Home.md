@@ -12,3 +12,6 @@
 * RNF[002] O sistema emitirá relatórios de produtos cadastrados;
 * RNF[003] O cadastro de produtos deverá conter nomenclaturas fiscais;
 
+
+ 
+
